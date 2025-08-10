@@ -1,0 +1,14 @@
+void main()
+{
+ int a=1,b=2;
+ clrscr();
+ if(0||b++)
+ {
+  printf("Executed");
+ }
+ else
+ {
+  printf("Not Executed");
+ }
+ getch();
+}

@@ -1,0 +1,10 @@
+//ESCAPE SEQUENCE
+void main()
+{
+ clrscr();
+// \n=new line
+ printf("wel\ncom\n");
+// \t=horizontal tab
+ printf("wel\tcom");
+ getch();
+}

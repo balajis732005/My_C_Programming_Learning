@@ -1,0 +1,12 @@
+//LOGICAL OPERATOR - &&(AND) , ||(OR) , !(NOT)
+void main()
+{
+  int a,b;
+  clrscr();
+  printf("Enter two numbers : ");
+  scanf("%d %d",&a,&b);
+  printf("AND OPERATOR : %d\n",a==b&&a>=b);
+  printf("OR OPERATOR : %d\n",a==b||a>=b);
+  printf("NOT OPERATIOR : %d\n",!a==b);
+  getch();
+}

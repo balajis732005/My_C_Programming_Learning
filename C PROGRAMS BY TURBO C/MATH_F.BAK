@@ -1,0 +1,8 @@
+//MATH FUNCTIONC
+#include<math.h>
+void main()
+{
+ clrscr();
+ printf("ABSOLUTE VALUE(change sign) : %d\n",abs(-25));
+ getch();
+}

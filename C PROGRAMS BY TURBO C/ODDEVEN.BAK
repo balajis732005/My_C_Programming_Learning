@@ -1,0 +1,18 @@
+//To Find the given number is even or odd
+//if else statement
+void main()
+{
+  int num;
+  clrscr();
+  printf("Enter a nymber : ");
+  scanf("%d",&num);
+  if(num%2==0)
+  {
+   printf("%d is EVEN",num);
+  }
+  else
+  {
+   printf("%d is ODD",num);
+  }
+  getch();
+}

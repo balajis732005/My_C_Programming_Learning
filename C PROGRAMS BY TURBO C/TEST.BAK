@@ -1,0 +1,13 @@
+//JUST USING FOR TESTING A PROGRAM PURPOSE
+void main()
+{
+ char name[100],state[100];
+ clrscr();
+ printf("Enter name : ");
+ scanf("%s",&name);
+ printf("Enter state : ");
+ scanf("%s",&state);
+ printf("\nNAME : %s",name);
+ printf("\nSTATE : %s",state);
+ getch();
+}

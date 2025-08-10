@@ -1,0 +1,57 @@
+//DOUBLY LINKED LIST DELETION AT BEGINNING
+#include<stdio.h>
+#include<stdlib.h>
+struct node
+{
+    int data;
+    struct node *prev;
+    struct node *next;
+};
+void main()
+{
+    struct node *head,*newnode,*temp;
+    int choice=1;
+    head=0;
+    while(choice)
+    {
+        newnode=(struct node *)malloc(sizeof(struct node));
+        printf("Enter the data : ");
+        scanf("%d",&newnode->data);
+        newnode->prev=0;
+        newnode->next=0;
+        if(head==0)
+        {
+            head=newnode;
+            temp=newnode;
+        }
+        else
+        {
+            newnode->prev=temp;
+            temp->next=newnode;
+            temp=newnode;
+        }
+        printf("Do you want to continue(1/0) : ");
+        scanf("%d",&choice);
+    }
+    printf("ELEMENTS OF DOUBLY LINKED LIST BEFORE DELETION : \n");
+    temp=head;
+    while(temp!=0)
+    {
+        printf("%d\n",temp->data);
+        temp=temp->next;
+    }
+    //DELETION OPERATION
+    temp=head;
+    head=temp->next;
+    free(temp);
+    head->prev=0;
+    printf("ELEMENTS OF DOUBLY LINKED LIST AFTER DELETION : \n");
+    temp=head;
+    while(temp!=0)
+    {
+        printf("%d\n",temp->data);
+        temp=temp->next;
+    }
+}
+
+

@@ -1,0 +1,13 @@
+//Do While loop basic
+void main()
+{
+ int i;
+ clrscr();
+ i=1;
+ do
+ {
+  printf("BALAJI S\n");
+  i++;
+ }while(i<=5);
+ getch();
+}

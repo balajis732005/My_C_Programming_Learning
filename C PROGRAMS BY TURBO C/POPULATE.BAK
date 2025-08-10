@@ -1,0 +1,34 @@
+/*
+In a town,the percentage of men is 52.The percentage of total literacy is 48.
+If total percentage of literate men is 35 of the total pop[ulation,write a
+program to find the total number of illiterate men and women if the
+population of the town is 80,000 ?
+*/
+void main()
+{
+ long long int total_pop;
+ double pop_men,pop_women,pop_literate,pop_literate_men,pop_literate_women,pop_illiterate,pop_illiterate_men,pop_illiterate_women;
+ clrscr();
+ printf("Enter the total population : ");
+ scanf("%",&total_pop);
+ total_pop=(double)total_pop;
+ pop_men=(52.0/total_pop)*100.0;
+ pop_women=total_pop-pop_men;
+ pop_literate=(48.0/total_pop)*100.0;
+ pop_literate_men=(35.0/total_pop)*100.0;
+ pop_literate_women=pop_literate-pop_literate_men;
+ pop_illiterate=total_pop-pop_literate;
+ pop_illiterate_men=total_pop-pop_literate_men;
+ pop_illiterate_women=total_pop-pop_literate_women;
+ printf("\nDETAILS SUMMERIZED : \n");
+ printf("\tTOTAL POPULATION : %.0lf\n",total_pop);
+ printf("\tMENS IN TOTAL POPULATION : %.0lf\n",pop_men);
+ printf("\tWOMENS IN TOTAL POPULATION : %.0lf\n",pop_women);
+ printf("\tLITERATE IN TOTAL POPULATION : %.0lf\n",pop_literate);
+ printf("\tLITERATE MEN IN TOTAL POPULATION : %.0lf\n",pop_literate_men);
+ printf("\tLITERATE WOMEN IN TOTAL POPULATION : %.0lf\n",pop_literate_women);
+ printf("\tLITERATE IN TOTAL POPULATION : %.0lf\n",pop_illiterate);
+ printf("\tILLITERATE MEN IN TOTAL POPULATION : %.0lf\n",pop_illiterate_men);
+ printf("\tILLITERATE WOMEN IN TOTAL POPULATION : %.0lf\n",pop_illiterate_women);
+ getch();
+}

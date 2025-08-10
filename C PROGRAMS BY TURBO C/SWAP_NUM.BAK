@@ -1,0 +1,21 @@
+/*Two numbers are input through the keyboard into two locations A and B.
+  Write a program to interchange the contents of A and B without using
+  third variable ?
+
+  Swaping two numbers without using third variable*** */
+
+void main()
+{
+ int a,b;
+ clrscr();
+ printf("Enter two different values of a,b : ");
+ scanf("%d %d",&a,&b);
+ printf("BEFORE SWAPING TWO NUMBERS : \n");
+ printf("\tA : %d\n\tB : %d\n",a,b);
+ printf("AFTER SWAPING TWO NUMBERS : \n");
+ a-=a+b;
+ b-=a+b;
+ printf("\tA : %d\n\tB : %d\n",a,b);
+ getch();
+}
+

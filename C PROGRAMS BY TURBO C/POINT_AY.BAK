@@ -1,0 +1,25 @@
+//POINTERS IN ARRAY
+void main()
+{
+ int AR[]={1,2,3,4,5,6,7,8},*p;
+ clrscr();
+ printf("SIZE OF ARRAY : %d\n",sizeof(AR)/sizeof(AR[0]));
+ p=&AR;
+ printf("VALUE OF *P : %d\n",*p);
+ printf("\tVALUE OF P : %d\n",p);
+ printf("VALUE OF *++p : %d\n",*++p);
+ printf("\tVALUE OF P : %d\n",p);
+ printf("VALUE OF ++*p : %d\n",++*p);
+ printf("\tVALUE OF P : %d\n",p);
+ printf("VALUE OF *p++ : %d\n",*p++);
+ printf("\tVALUE OF P : %d\n",p);
+ printf("VALUE OF *--p : %d\n",*--p);
+ printf("\tVALUE OF P : %d\n",p);
+ printf("VALUE OF --*p : %d\n",--*p);
+ printf("\tVALUE OF P : %d\n",p);
+ printf("VALUE OF *p-- : %d\n",*p--);
+ printf("\tVALUE OF P : %d\n",p);
+ printf("VALUE OF *P : %d\n",*p);
+ printf("\tVALUE OF P : %d\n",p);
+ getch();
+}

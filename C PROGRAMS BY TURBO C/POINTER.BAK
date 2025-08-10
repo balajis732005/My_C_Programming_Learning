@@ -1,0 +1,14 @@
+//POINTERS
+void main()
+{
+ int a=10,*p;
+ clrscr();
+ p=&a;
+ printf("VALUE OF A : %d\n",a);
+ printf("ADDRESS OF A : %d\n",&a);
+ printf("VALUE OF P : %d\n",p);
+ printf("ADDRESS OF P : %d\n",&p);
+ printf("DEREFERENCING p : %d\n",*p);
+ getch();
+}
+

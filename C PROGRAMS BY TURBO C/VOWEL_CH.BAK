@@ -1,0 +1,19 @@
+//To Find the given string contain a vowels
+//if else statement
+void main()
+{
+  char str[100];
+  clrscr();
+  printf("Enter a string : ");
+  scanf("%[^\n]%*c",&str);
+  vowels='a','e','i','o','u','A','E','I','O','U';
+  if(str==vowels)
+  {
+   printf("%[^\n]%*c is contain vowels",str);
+  }
+  else
+  {
+   printf("%[^\n]%*c is doesn\'t contain vowels",str);
+  }
+  getch();
+}

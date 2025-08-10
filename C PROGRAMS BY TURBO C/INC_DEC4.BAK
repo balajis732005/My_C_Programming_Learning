@@ -1,0 +1,9 @@
+//INCREMENT and DECREMENT OPERATORS (++ , --)
+void main()
+{
+  int a=10;
+  clrscr();
+  printf("1 : %d\n2 : %d\n",++a,a++);
+  printf("3 : %d\n4 : %d\n",a--,--a);
+  getch();
+}

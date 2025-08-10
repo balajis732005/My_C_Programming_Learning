@@ -1,0 +1,13 @@
+//ASSIGNMENT OPERATOR - =,+=,-=,*=,/=,%=,<<=,>>=,&=,|=,^=
+void main()
+{
+  int a=1;
+  clrscr();
+  printf("Enter a numbers : ");
+  scanf("%d %d",&a);
+  a=10;
+  printf("ASSIGN : %d\n",a);
+  a+=10;
+  printf("INCREMENT THAN ASSIGN : %d\n",a);
+  getch();
+}

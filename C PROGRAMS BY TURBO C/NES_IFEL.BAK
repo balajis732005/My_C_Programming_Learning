@@ -1,0 +1,42 @@
+//To find the 4 subject marks of a student is pass or not
+//Nested if else statement
+void main()
+{
+  int m1,m2,m3,m4;
+  clrscr();
+  printf("Enter 4 subject marks : ");
+  scanf("%d %d %d %d",&m1,&m2,&m3,&m4);
+  if(m1>=40)
+  {
+   printf("%d is pass\n",m1);
+   if(m2>=40)
+   {
+    printf("%d is pass\n",m2);
+    if(m3>=40)
+    {
+     printf("%d is pass\n"{);
+     if(m4>=40)
+     {
+      printf("%d is pass\n",m4);
+     }
+     else
+     {
+      printf("%d is fail\n",m4);
+     }
+    }
+    else
+    {
+     printf("%d is fail\n",m3);
+    }
+   }
+   else
+   {
+    printf("%d is fail\n",m2);
+   }
+  }
+  else
+  {
+   printf("%d is fail\n",m1);
+  }
+  getch();
+}

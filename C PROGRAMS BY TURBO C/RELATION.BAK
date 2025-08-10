@@ -1,0 +1,9 @@
+void main()
+{
+  int a,b;
+  clsscr();
+  printf("Enter two numbers : ");
+  scanf("%d %d",&a,&b);
+  printf("EQUAL TO : %d\n",a==b);
+  getch();
+}
